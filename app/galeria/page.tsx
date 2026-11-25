@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 export default function Galeria() {
-  const imagenes = ["bolso1.jpg", "bolso2.jpg", "bolso3.jpg", "bolso4.jpg"];
+  const imagenes = ["afro01.jpg", "afro02.jpg", "afro03.jpg", "afro04.jpg", "afro05.jpg", "afro06.jpg", "afro07.jpg", "afro08.jpg", "afro09.jpg", "afro10.jpg"];
 
   const [imagenSeleccionada, setImagenSeleccionada] = useState<string | null>(
     null,
@@ -73,7 +73,7 @@ export default function Galeria() {
                 fontWeight: "500",
               }}
             >
-              Producto {index + 1}
+              {/*Producto {index + 1}*/}
             </p>
           </div>
         ))}

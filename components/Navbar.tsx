@@ -7,14 +7,14 @@ export default function Navbar() {
   const pathname = usePathname();
 
   const getStyle = (path: string) => ({
-    color: pathname === path ? "#facc15" : "white",
+    color: pathname === path ? "#E8D7E4" : "white",
     textDecoration: "none",
     fontWeight: pathname === path ? "700" : "500",
     cursor: "pointer",
     transition: "all 0.2s ease",
 
     borderBottom:
-      pathname === path ? "2px solid #facc15" : "2px solid transparent",
+      pathname === path ? "2px solid #E8D7E4" : "2px solid transparent",
     paddingBottom: "4px",
   });
 
@@ -22,12 +22,29 @@ export default function Navbar() {
     <nav
       style={{
         padding: "1rem 2rem",
-        background: "#1f2937",
+        position: "sticky",
+        top: 0,
+        zIndex: 1000,
+        background: "#8A4F70",
         display: "flex",
-        gap: "2rem",
+        gap: "3rem",
+       // justifyContent: "space-between",
         justifyContent: "center",
+        boxShadow: "0 2px 8px rgba(0,0,0,0.15)",
       }}
     >
+    <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+        <img
+          src="/logo.jpg"
+          alt="Mujeres Benacantil"
+          style={{ height: "50px" }}
+        />
+        <div>
+          <div style={{ fontWeight: "bold", color: "white" }}>
+            Mujeres Benacantil
+          </div>
+        </div>
+      </div>
       <Link
         href="/"
         style={getStyle("/")}

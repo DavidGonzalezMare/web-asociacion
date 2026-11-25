@@ -41,6 +41,11 @@ export default function RootLayout({
             padding: "2rem",
             width: "100%",
             flex: 1,
+            maxWidth: "1200px",
+            margin: "0 auto",   
+            borderRadius: "16px",
+            background: "white",         
+            boxShadow: "0 4px 20px rgba(0,0,0,0.08)",
           }}
         >
           {children}

@@ -6,13 +6,13 @@ export default function Footer() {
       style={{
         marginTop: "auto",
         padding: "2rem",
-        background: "#111827",
+        background: "#6F3F5D",
         color: "white",
       }}
     >
       <div
         style={{
-          maxWidth: "1000px",
+          maxWidth: "1200px",
           margin: "0 auto",
           display: "flex",
           justifyContent: "space-between",
