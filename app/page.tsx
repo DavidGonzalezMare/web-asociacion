@@ -4,10 +4,10 @@ import Link from "next/link";
 
 export default function Home() {
   const buttonStyle = {
-    background: "#1f2937",
+    background: "#8A4F70",
     color: "white",
-    padding: "0.5rem 1rem",
-    borderRadius: "6px",
+    padding: "0.75rem 1.5rem",
+    borderRadius: "12px",
     textDecoration: "none",
     fontWeight: "500",
     display: "inline-block",
@@ -16,7 +16,7 @@ export default function Home() {
   };
 
   const handleHover = (e: any) => {
-    e.currentTarget.style.background = "#374151";
+    e.currentTarget.style.background = "#6F3F5D";
   };
 
   const handleOut = (e: any) => {
@@ -25,21 +25,74 @@ export default function Home() {
 
   return (
     <main style={{ padding: "2rem", maxWidth: "900px", margin: "0 auto" }}>
-      
-      {/* Título principal */}
-      <h1 style={{ fontSize: "2.5rem", marginBottom: "1rem", fontWeight: "700" }}>
-        Asociación
-      </h1>
+      <div
+        style={{
+          background: "#F8F0F5",
+          padding: "3rem",
+          borderRadius: "20px",
+          marginBottom: "3rem",
+          boxShadow: "0 6px 18px rgba(138,79,112,0.12)"
+        }}
+      >
+        {/* Título principal */}
+        <h1
+          style={{
+            fontSize: "3rem",
+            marginBottom: "0.5rem",
+            color: "#8A4F70",
+            fontWeight: "700",
+          }}
+        >
+          Mujeres Benacantil
+        </h1>
 
-      {/* Introducción */}
-      <p style={{ fontSize: "1.2rem", marginBottom: "2rem" }}>
-        Somos una asociación sin ánimo de lucro comprometida con la creación de
-        productos artesanales y el desarrollo de proyectos para nuestra comunidad.
-      </p>
+        {/* Título secundario */}
+        <h2
+          style={{
+            fontSize: "1.5rem",
+            marginBottom: "2rem",
+            color: "#B58AA3",
+            fontWeight: "400",
+            fontStyle: "italic",
+            letterSpacing: "1px"
+          }}
+        >
+          Crear para sanar
+        </h2>
+
+        {/* Introducción */}
+        <p
+          style={{
+            fontSize: "1.2rem",
+            margin: 0,
+          }}
+        >
+          Mujeres Benacantil es un espacio de apoyo, creatividad y crecimiento
+          personal donde las mujeres pueden compartir experiencias, desarrollar
+          nuevas habilidades y participar en actividades que favorecen el
+          bienestar, la autonomía y la reconstrucción de proyectos de vida.
+        </p>
+      </div>
 
       {/* Sección proyectos */}
-      <section style={{ marginBottom: "2rem" }}>
-        <h2 style={{ marginBottom: "0.5rem", fontWeight: "600" }}>
+      <section
+        style={{
+          marginBottom: "4rem",
+          paddingBottom: "2rem",
+          borderBottom: "1px solid #E8D7E4",
+          background: "#FAF8FA",
+          padding: "2rem",
+          borderRadius: "16px",
+          boxShadow: "0 4px 12px rgba(0,0,0,0.06)",
+        }}
+      >
+        <h2
+          style={{
+            marginBottom: "0.5rem",
+            fontWeight: "600",
+            color: "#8A4F70",
+          }}
+        >
           Proyectos
         </h2>
         <p>
@@ -58,8 +111,24 @@ export default function Home() {
       </section>
 
       {/* Sección galería */}
-      <section style={{ marginBottom: "2rem" }}>
-        <h2 style={{ marginBottom: "0.5rem", fontWeight: "600" }}>
+      <section
+        style={{
+          marginBottom: "4rem",
+          paddingBottom: "2rem",
+          borderBottom: "1px solid #E8D7E4",
+          background: "#FAF8FA",
+          padding: "2rem",
+          borderRadius: "16px",
+          boxShadow: "0 4px 12px rgba(0,0,0,0.06)",
+        }}
+      >
+        <h2
+          style={{
+            marginBottom: "0.5rem",
+            fontWeight: "600",
+            color: "#8A4F70",
+          }}
+        >
           Productos
         </h2>
         <p>
@@ -79,7 +148,13 @@ export default function Home() {
 
       {/* Cierre */}
       <section>
-        <h2 style={{ marginBottom: "0.5rem", fontWeight: "600" }}>
+        <h2
+          style={{
+            marginBottom: "0.5rem",
+            fontWeight: "600",
+            color: "#8A4F70",
+          }}
+        >
           Colabora con nosotros
         </h2>
         <p>
@@ -87,7 +162,6 @@ export default function Home() {
           en contactar con nosotros.
         </p>
       </section>
-
     </main>
   );
 }

@@ -31,6 +31,7 @@ export default function Navbar() {
        // justifyContent: "space-between",
         justifyContent: "center",
         boxShadow: "0 2px 8px rgba(0,0,0,0.15)",
+        flexWrap: "wrap",
       }}
     >
     <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
