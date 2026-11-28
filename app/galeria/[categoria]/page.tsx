@@ -21,7 +21,7 @@ const galerias = {
 
   afroyeye: {
     titulo: "Afroyeye",
-    imagenes: ["f01.jpg", "f02.jpg", "f03.jpg", "f04.jpg"],
+    imagenes: ["f01.jpg", "f02.jpg", "f03.jpg", "f04.jpg", "f05.jpg", "f06.jpg", "f07.jpg", "f08.jpg", "f09.jpg", "f10.jpg"],
   },
 
   serigrafia: {
@@ -31,7 +31,7 @@ const galerias = {
 
   mas: {
     titulo: "Más",
-    imagenes: ["f01.jpg", "f02.jpg", "f03.jpg", "f04.jpg"],
+    imagenes: ["f01.jpg", "f02.jpg", "f03.jpg", "f04.jpg", "f05.jpg", "f06.jpg"],
   },
 };
 

@@ -38,3 +38,22 @@ h1, h2 {
 p {
   line-height: 1.6;
 }
+
+.menu-desktop {
+  display: flex !important;
+  gap: 3rem;
+}
+
+.menu-hamburguesa {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .menu-desktop {
+    display: none !important;
+  }
+
+  .menu-hamburguesa {
+    display: block !important;
+  }
+}
