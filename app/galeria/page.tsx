@@ -21,43 +21,25 @@ const categorias = [
 
 export default function Galeria() {
   return (
-    <div
-      style={{
-        maxWidth: "1000px",
-        margin: "0 auto",
-      }}
-    >
-      <h1
-        style={{
-          color: "#8A4F70",
-          marginBottom: "2rem",
-        }}
-      >
-        Galería
-      </h1>
+    <div className="contenedor-pagina">
+      {/* Cabecera unificada con Quiénes somos y Proyectos */}
+      <section className="tarjeta-presentacion">
+        <h1 className="titulo-principal">Galería</h1>
+        <p style={{ fontSize: "1.15rem", margin: 0 }}>
+          Explora nuestras colecciones, tejidos artesanales y piezas confeccionadas en cada proyecto.
+        </p>
+      </section>
 
-      <div
-        style={{
-          display: "grid",
-          gap: "1.5rem",
-        }}
-      >
+      {/* Cuadrícula de categorías */}
+      <div className="grid-galeria">
         {categorias.map((categoria) => (
           <Link
             key={categoria.ruta}
             href={`/galeria/${categoria.ruta}`}
-            style={{
-              background: "#F8F0F5",
-              padding: "2rem",
-              borderRadius: "16px",
-              textDecoration: "none",
-              color: "#8A4F70",
-              fontSize: "1.3rem",
-              fontWeight: "600",
-              boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
-            }}
+            className="tarjeta-categoria"
           >
-            {categoria.nombre}
+            <span>{categoria.nombre}</span>
+            <span>→</span>
           </Link>
         ))}
       </div>

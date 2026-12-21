@@ -1,12 +1,30 @@
 export default function Contacto() {
   return (
-    <main style={{ padding: "2rem" }}>
-      <h1>Contacto</h1>
+    <div className="contenedor-pagina">
+      <section className="tarjeta-presentacion">
+        <h1 className="titulo-principal">Contacto</h1>
 
-      <p>Puedes escribirnos a:</p>
-      <p><strong>contacto@asociacion.org</strong></p>
+        <p style={{ fontSize: "1.15rem", marginBottom: "0.75rem" }}>
+          Puedes escribirnos a:
+        </p>
 
-      <p>O seguirnos en redes sociales.</p>
-    </main>
+        <p style={{ fontSize: "1.25rem", marginBottom: "1.5rem" }}>
+          <a
+            href="mailto:contacto@asociacion.org"
+            style={{
+              color: "var(--morado-principal)",
+              fontWeight: "700",
+              textDecoration: "underline",
+            }}
+          >
+            contacto_pendiente@asociacion.org
+          </a>
+        </p>
+
+        <p style={{ fontSize: "1.1rem", margin: 0 }}>
+          O seguirnos en redes sociales.
+        </p>
+      </section>
+    </div>
   );
 }

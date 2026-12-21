@@ -94,6 +94,7 @@ export default function GaleriaCategoria({
           style={{
             position: "fixed",
             inset: 0,
+            zIndex: 2000,
             background: "rgba(0,0,0,0.85)",
             display: "flex",
             justifyContent: "center",

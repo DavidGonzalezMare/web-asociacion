@@ -1,171 +1,62 @@
-"use client";
-
 import Link from "next/link";
 
 export default function Home() {
-  const buttonStyle = {
-    background: "#8A4F70",
-    color: "white",
-    padding: "0.75rem 1.5rem",
-    borderRadius: "12px",
-    textDecoration: "none",
-    fontWeight: "500",
-    display: "inline-block",
-    marginTop: "0.5rem",
-    transition: "all 0.2s ease",
-  };
-
-  const handleHover = (e: any) => {
-    e.currentTarget.style.background = "#6F3F5D";
-  };
-
-  const handleOut = (e: any) => {
-    e.currentTarget.style.background = "#1f2937";
-  };
-
   return (
-    <main style={{ padding: "2rem", maxWidth: "900px", margin: "0 auto" }}>
-      <div
-        style={{
-          background: "#F8F0F5",
-          padding: "3rem",
-          borderRadius: "20px",
-          marginBottom: "3rem",
-          boxShadow: "0 6px 18px rgba(138,79,112,0.12)"
-        }}
-      >
-        {/* Título principal */}
-        <h1
-          style={{
-            fontSize: "3rem",
-            marginBottom: "0.5rem",
-            color: "#8A4F70",
-            fontWeight: "700",
-          }}
-        >
-          Mujeres Benacantil
-        </h1>
+    <div className="contenedor-pagina">
+      {/* Cabecera / Presentación */}
+      <section className="tarjeta-presentacion">
+        <h1 className="titulo-principal">Mujeres Benacantil</h1>
 
-        {/* Título secundario */}
-        <h2
-          style={{
-            fontSize: "1.5rem",
-            marginBottom: "2rem",
-            color: "#B58AA3",
-            fontWeight: "400",
-            fontStyle: "italic",
-            letterSpacing: "1px"
-          }}
-        >
-“Por un mundo donde seamos socialmente iguales, humanamente diferentes y totalmente libres” <br></br>
-(Rosa Luxemburgo)
+        <h2 className="subtitulo-principal">
+          “Por un mundo donde seamos socialmente iguales, humanamente diferentes y totalmente libres” <br />
+          (Rosa Luxemburgo)
         </h2>
 
-        {/* Introducción */}
-        <p
-          style={{
-            fontSize: "1.2rem",
-            margin: 0,
-          }}
-        >
-Mujeres Benacantil es un espacio de apoyo, creatividad y crecimiento personal donde las mujeres pueden compartir experiencias, desarrollar nuevas habilidades y participar en actividades que favorecen el bienestar, la autonomía y la reconstrucción de proyectos de vida.
-<br></br>
-<br></br>
-El proyecto nace al confluir una maestra y dos trabajadoras sociales en un recurso de acogida para mujeres hijas e hijos que han sufrido violencia de género, donde después de muchos años de experiencia nos damos cuenta que tras el paso por el centro de recuperación es necesario en muchos casos seguir acompañando hacia la inclusión social y laboral a estas mujeres, ya que muchas de ellas cuentan con una escasa red de apoyo, no dominan la lengua, sus recursos económicos son muy limitados así como su formación y experiencia laboral.
-<br></br>
-<br></br>
-Con ello decidimos crear un taller para la formación en costura y confección de bolsos, fundas de gafas, entre otras, siendo estas mujeres las protagonistas del proyecto y con el compromiso de utilizar materia prima elaborada a su vez por otras mujeres en situación de vulnerabilidad o exclusión social.
+        <p style={{ fontSize: "1.15rem", marginBottom: "1.25rem" }}>
+          Mujeres Benacantil es un espacio de apoyo, creatividad y crecimiento personal donde las mujeres pueden compartir experiencias, desarrollar nuevas habilidades y participar en actividades que favorecen el bienestar, la autonomía y la reconstrucción de proyectos de vida.
         </p>
-      </div>
 
-      {/* Sección proyectos */}
-      <section
-        style={{
-          marginBottom: "4rem",
-          paddingBottom: "2rem",
-          borderBottom: "1px solid #E8D7E4",
-          background: "#FAF8FA",
-          padding: "2rem",
-          borderRadius: "16px",
-          boxShadow: "0 4px 12px rgba(0,0,0,0.06)",
-        }}
-      >
-        <h2
-          style={{
-            marginBottom: "0.5rem",
-            fontWeight: "600",
-            color: "#8A4F70",
-          }}
-        >
-          Proyectos
-        </h2>
+        <p style={{ fontSize: "1.15rem", marginBottom: "1.25rem" }}>
+          El proyecto nace al confluir una maestra y dos trabajadoras sociales en un recurso de acogida para mujeres, hijas e hijos que han sufrido violencia de género, donde después de muchos años de experiencia nos damos cuenta de que tras el paso por el centro de recuperación es necesario en muchos casos seguir acompañando hacia la inclusión social y laboral a estas mujeres, ya que muchas de ellas cuentan con una escasa red de apoyo, no dominan la lengua y sus recursos económicos, formación y experiencia laboral son muy limitados.
+        </p>
+
+        <p style={{ fontSize: "1.15rem", margin: 0 }}>
+          Con ello decidimos crear un taller para la formación en costura y confección de bolsos, fundas de gafas, entre otras piezas, siendo estas mujeres las protagonistas del proyecto y con el compromiso de utilizar materia prima elaborada a su vez por otras mujeres en situación de vulnerabilidad o exclusión social.
+        </p>
+      </section>
+
+      {/* Enlace a Proyectos */}
+      <section className="tarjeta-seccion">
+        <h2 className="titulo-seccion">Proyectos</h2>
         <p>
           Trabajamos en distintas iniciativas que fomentan la creatividad, la
-          inclusión y el apoyo a colectivos locales.
+          inclusión y el apoyo a colectivos locales e internacionales.
         </p>
-
-        <Link
-          href="/proyectos"
-          style={buttonStyle}
-          onMouseOver={handleHover}
-          onMouseOut={handleOut}
-        >
+        <Link href="/proyectos" className="btn-benacantil">
           Ver proyectos →
         </Link>
       </section>
 
-      {/* Sección galería */}
-      <section
-        style={{
-          marginBottom: "4rem",
-          paddingBottom: "2rem",
-          borderBottom: "1px solid #E8D7E4",
-          background: "#FAF8FA",
-          padding: "2rem",
-          borderRadius: "16px",
-          boxShadow: "0 4px 12px rgba(0,0,0,0.06)",
-        }}
-      >
-        <h2
-          style={{
-            marginBottom: "0.5rem",
-            fontWeight: "600",
-            color: "#8A4F70",
-          }}
-        >
-          Productos
-        </h2>
+      {/* Enlace a Galería */}
+      <section className="tarjeta-seccion">
+        <h2 className="titulo-seccion">Productos</h2>
         <p>
           Descubre algunos de los productos que elaboramos y que forman parte de
           nuestras actividades.
         </p>
-
-        <Link
-          href="/galeria"
-          style={buttonStyle}
-          onMouseOver={handleHover}
-          onMouseOut={handleOut}
-        >
+        <Link href="/galeria" className="btn-benacantil">
           Ver galería →
         </Link>
       </section>
 
       {/* Cierre */}
-      <section>
-        <h2
-          style={{
-            marginBottom: "0.5rem",
-            fontWeight: "600",
-            color: "#8A4F70",
-          }}
-        >
-          Colabora con nosotros
-        </h2>
+      <section style={{ padding: "0.5rem 0" }}>
+        <h2 className="titulo-seccion">Colabora con nosotros</h2>
         <p>
           Si quieres colaborar o saber más sobre nuestras actividades, no dudes
           en contactar con nosotros.
         </p>
       </section>
-    </main>
+    </div>
   );
 }

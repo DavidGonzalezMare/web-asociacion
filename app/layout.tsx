@@ -37,8 +37,8 @@ export default function RootLayout({
         <Navbar />
 
         <main
+          className="contenido-principal"
           style={{
-            padding: "2rem",
             width: "100%",
             flex: 1,
             maxWidth: "1200px",

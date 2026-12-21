@@ -1,12 +1,10 @@
-import Link from "next/link";
-
 export default function Footer() {
   return (
     <footer
       style={{
-        marginTop: "auto",
+        marginTop: "2rem",
         padding: "2rem",
-        background: "#6F3F5D",
+        background: "var(--morado-oscuro)",
         color: "white",
       }}
     >
@@ -16,41 +14,54 @@ export default function Footer() {
           margin: "0 auto",
           display: "flex",
           justifyContent: "space-between",
+          alignItems: "center",
           flexWrap: "wrap",
           gap: "1.5rem",
         }}
       >
         {/* Marca */}
         <div>
-          <h3>Asociación</h3>
-          <p style={{ fontSize: "0.9rem" }}>
+          <h3 style={{ fontWeight: "700", marginBottom: "0.25rem" }}>
+            Mujeres Benacantil
+          </h3>
+          <p style={{ fontSize: "0.9rem", color: "#E8D7E4", margin: 0 }}>
             Trabajamos por una comunidad más creativa e inclusiva.
           </p>
         </div>
 
- 
         {/* Redes */}
-        <div style={{ fontSize: "0.9rem" }}>
-          <a href="#" style={{ color: "white", textDecoration: "none" }}>
+        <div style={{ fontSize: "0.95rem" }}>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "white", textDecoration: "none" }}
+          >
             Instagram
           </a>{" "}
           •{" "}
-          <a href="#" style={{ color: "white", textDecoration: "none" }}>
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "white", textDecoration: "none" }}
+          >
             Facebook
           </a>
         </div>
-     </div>
+      </div>
 
       {/* Línea inferior */}
       <p
         style={{
           textAlign: "center",
           marginTop: "2rem",
-          fontSize: "0.8rem",
-          color: "#9ca3af",
+          marginBottom: 0,
+          fontSize: "0.85rem",
+          color: "#E8D7E4",
         }}
       >
-        © 2026 Asociación · Hecho con 💜✨
+        © 2026 Mujeres Benacantil · Hecho con 💜✨
       </p>
     </footer>
   );

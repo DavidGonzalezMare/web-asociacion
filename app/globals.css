@@ -1,8 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f9fafb;
+  --foreground: #111827;
+  --morado-principal: #8A4F70;
+  --morado-oscuro: #6F3F5D;
+  --morado-suave: #B58AA3;
+  --fondo-destacado: #F8F0F5;
+  --fondo-tarjeta: #FAF8FA;
 }
 
 @theme inline {
@@ -12,33 +17,98 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-body {
-  background-color: #f9fafb;
-  color: #111827;
   font-family: system-ui, sans-serif;
 }
 
-h1, h2 {
-  color: #111827;
-}
-
 p {
-  line-height: 1.6;
+  line-height: 1.75;
 }
 
+/* Contenedor común para las páginas interiores */
+.contenedor-pagina {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Cabecera destacada (usada en Inicio/Quiénes somos y Proyectos) */
+.tarjeta-presentacion {
+  background: var(--fondo-destacado);
+  border-radius: 20px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 6px 18px rgba(138, 79, 112, 0.12);
+}
+
+.titulo-principal {
+  font-size: 2.75rem;
+  margin-bottom: 0.5rem;
+  color: var(--morado-principal);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.subtitulo-principal {
+  font-size: 1.35rem;
+  margin-bottom: 1.5rem;
+  color: var(--morado-suave);
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Tarjetas de contenido (Proyectos, accesos, etc.) */
+.tarjeta-seccion {
+  background: var(--fondo-tarjeta);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid #E8D7E4;
+}
+
+.titulo-seccion {
+  color: var(--morado-principal);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.subtitulo-seccion {
+  color: var(--morado-suave);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+/* Botón unificado */
+.btn-benacantil {
+  background-color: var(--morado-principal);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-benacantil:hover {
+  background-color: var(--morado-oscuro);
+}
+
+/* Imágenes */
+.imagen-proyecto {
+  display: block;
+  width: 45%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 12px;
+}
+
+/* Menú y responsive */
 .menu-desktop {
   display: flex !important;
   gap: 3rem;
@@ -46,6 +116,10 @@ p {
 
 .menu-hamburguesa {
   display: none !important;
+}
+
+.contenido-principal {
+  padding: 2rem;
 }
 
 @media (max-width: 768px) {
@@ -56,29 +130,98 @@ p {
   .menu-hamburguesa {
     display: block !important;
   }
-}
 
-.imagen-proyecto {
-  display: block;
-  width: 40%;
-  height: auto;
-  margin: 1.5rem auto;
-  border-radius: 12px;
-}
-
-@media (max-width: 768px) {
   .imagen-proyecto {
     width: 100% !important;
   }
-}
 
-.tarjeta-proyecto {
-  padding: 2rem;
-}
+  .tarjeta-seccion {
+    padding: 1.25rem;
+  }
 
-@media (max-width: 768px) {
-  .tarjeta-proyecto {
-    padding: 1rem;
+  .tarjeta-presentacion {
+    padding: 1.5rem;
+  }
+
+  .titulo-principal {
+    font-size: 2rem;
+  }
+
+  .contenido-principal {
+    padding: 1.25rem;
   }
 }
+
+.nav-link {
+  text-decoration: none;
+  padding-bottom: 4px;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.85;
+}
+
+/* Cuadrícula y tarjetas de categorías en Galería */
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta-categoria {
+  background: var(--fondo-tarjeta);
+  border: 1px solid #E8D7E4;
+  padding: 2rem;
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--morado-principal);
+  font-size: 1.3rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.tarjeta-categoria:hover {
+  transform: translateY(-3px);
+  background: var(--fondo-destacado);
+}
+
+/* Cuadrícula de fotos y visor ampliado */
+.grid-fotos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.foto-galeria {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.foto-galeria:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(138, 79, 112, 0.2);
+}
+
+.visor-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  cursor: zoom-out;
+}
+
 
