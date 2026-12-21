@@ -57,3 +57,28 @@ p {
     display: block !important;
   }
 }
+
+.imagen-proyecto {
+  display: block;
+  width: 40%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .imagen-proyecto {
+    width: 100% !important;
+  }
+}
+
+.tarjeta-proyecto {
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .tarjeta-proyecto {
+    padding: 1rem;
+  }
+}
+

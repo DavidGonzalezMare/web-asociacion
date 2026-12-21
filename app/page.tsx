@@ -57,7 +57,8 @@ export default function Home() {
             letterSpacing: "1px"
           }}
         >
-          Crear para sanar
+“Por un mundo donde seamos socialmente iguales, humanamente diferentes y totalmente libres” <br></br>
+(Rosa Luxemburgo)
         </h2>
 
         {/* Introducción */}
@@ -67,10 +68,13 @@ export default function Home() {
             margin: 0,
           }}
         >
-          Mujeres Benacantil es un espacio de apoyo, creatividad y crecimiento
-          personal donde las mujeres pueden compartir experiencias, desarrollar
-          nuevas habilidades y participar en actividades que favorecen el
-          bienestar, la autonomía y la reconstrucción de proyectos de vida.
+Mujeres Benacantil es un espacio de apoyo, creatividad y crecimiento personal donde las mujeres pueden compartir experiencias, desarrollar nuevas habilidades y participar en actividades que favorecen el bienestar, la autonomía y la reconstrucción de proyectos de vida.
+<br></br>
+<br></br>
+El proyecto nace al confluir una maestra y dos trabajadoras sociales en un recurso de acogida para mujeres hijas e hijos que han sufrido violencia de género, donde después de muchos años de experiencia nos damos cuenta que tras el paso por el centro de recuperación es necesario en muchos casos seguir acompañando hacia la inclusión social y laboral a estas mujeres, ya que muchas de ellas cuentan con una escasa red de apoyo, no dominan la lengua, sus recursos económicos son muy limitados así como su formación y experiencia laboral.
+<br></br>
+<br></br>
+Con ello decidimos crear un taller para la formación en costura y confección de bolsos, fundas de gafas, entre otras, siendo estas mujeres las protagonistas del proyecto y con el compromiso de utilizar materia prima elaborada a su vez por otras mujeres en situación de vulnerabilidad o exclusión social.
         </p>
       </div>
 

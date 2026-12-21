@@ -70,15 +70,6 @@ export default function Navbar() {
           onMouseOver={(e) => (e.currentTarget.style.opacity = "0.85")}
           onMouseOut={(e) => (e.currentTarget.style.opacity = "1")}
         >
-          Home
-        </Link>
-
-        <Link
-          href="/quienes-somos"
-          style={getStyle("/quienes-somos")}
-          onMouseOver={(e) => (e.currentTarget.style.opacity = "0.85")}
-          onMouseOut={(e) => (e.currentTarget.style.opacity = "1")}
-        >
           Quiénes somos
         </Link>
 
@@ -122,14 +113,9 @@ export default function Navbar() {
           }}
         >
           <Link href="/" style={getStyle("/")} onClick={() => setMenuAbierto(false)}>
-            Inicio
-          
+            Quiénes somos          
           </Link>
-
-          <Link href="/quienes-somos" style={getStyle("/quienes-somos")} onClick={() => setMenuAbierto(false)}>
-            Quiénes somos
-          </Link>
-
+ 
           <Link href="/proyectos" style={getStyle("/proyectos")} onClick={() => setMenuAbierto(false)}>
             Proyectos
           </Link>
