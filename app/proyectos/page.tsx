@@ -67,11 +67,6 @@ export default function Proyectos() {
           las mujeres que participan en nuestro proyecto confeccionen nuevos diseños
           de bolsos.
         </p>
-        <img
-          src="/galeria/afroyeye/f01.jpg"
-          alt="Afroyeye"
-          className="imagen-proyecto"
-        />
       </article>
 
       {/* Proyecto 3 */}
