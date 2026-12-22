@@ -25,7 +25,7 @@ export default function Footer() {
             Mujeres Benacantil
           </h3>
           <p style={{ fontSize: "0.9rem", color: "#E8D7E4", margin: 0 }}>
-            Trabajamos por una comunidad más creativa e inclusiva.
+            “Por un mundo donde seamos socialmente iguales, humanamente diferentes y totalmente libres”           (Rosa Luxemburgo)
           </p>
         </div>
 
@@ -61,7 +61,7 @@ export default function Footer() {
           color: "#E8D7E4",
         }}
       >
-        © 2026 Mujeres Benacantil · Hecho con 💜✨
+        © 2027 Mujeres Benacantil · Hecho con 💜✨
       </p>
     </footer>
   );
