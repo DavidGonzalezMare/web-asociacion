@@ -26,7 +26,7 @@ export default function Proyectos() {
         </p>
 
         <img
-          src="/images/inicio02.jpg"
+          src="/images/inicio03.jpg"
           alt="Cooperativa Chaouen"
           className="imagen-proyecto"
         />
