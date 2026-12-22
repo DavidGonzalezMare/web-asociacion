@@ -75,10 +75,10 @@ export default function Home() {
 
       {/* Cierre */}
       <section className="tarjeta-seccion">
-        <h2 className="titulo-seccion">Colabora con nosotros</h2>
+        <h2 className="titulo-seccion">Colabora con nosotras</h2>
         <p>
           Si quieres colaborar o saber más sobre nuestras actividades, no dudes
-          en contactar con nosotros.
+          en contactar con nosotras.
         </p>
         <Link href="/contacto" className="btn-benacantil">
           Contacto →

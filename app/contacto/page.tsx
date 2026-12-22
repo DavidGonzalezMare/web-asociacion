@@ -24,7 +24,7 @@ export default function Contacto() {
               textDecoration: "underline",
             }}
           >
-            contacto_pendiente@asociacion.org
+            mujeres.benacantil@gmail.com
           </a>
         </p>
 
