@@ -2,6 +2,10 @@ import Link from "next/link";
 
 const categorias = [
   {
+    nombre: "Colección 2027",
+    ruta: "coleccion2027",
+  },
+  {
     nombre: "Cooperativa Chaouen",
     ruta: "chaouen",
   },

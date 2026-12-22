@@ -49,7 +49,7 @@ export default function Navbar() {
           }}
         >
           <img
-            src="/logo.jpg"
+            src="/images/logo2.jpg"
             alt="Mujeres Benacantil"
             style={{ height: "50px", borderRadius: "6px" }}
           />

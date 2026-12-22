@@ -24,6 +24,13 @@ export default function Proyectos() {
           de Mendil del Norte. Allí se elaboran tejidos para quienes buscan un
           turismo sostenible y saben apreciar el valor de los productos artesanales.
         </p>
+
+        <img
+          src="/images/inicio02.jpg"
+          alt="Cooperativa Chaouen"
+          className="imagen-proyecto"
+        />
+
         <p style={{ marginBottom: "1rem" }}>
           El trabajo de estas mujeres les permite empoderarse, repercutiendo
           directamente en la mejora de la calidad de vida de sus propias familias
@@ -31,7 +38,7 @@ export default function Proyectos() {
         </p>
 
         <img
-          src="/galeria/chaouen/f01.jpg"
+          src="/galeria/chaouen/f11.jpg"
           alt="Cooperativa Chaouen"
           className="imagen-proyecto"
         />
@@ -61,6 +68,11 @@ export default function Proyectos() {
           voluntariado en el país de origen, así como una tienda física en Madrid,
           donde vende sus productos.
         </p>
+        <img
+          src="/galeria/afroyeye/f11.jpg"
+          alt="Cooperativa Chaouen"
+          className="imagen-proyecto"
+        />
         <p style={{ marginBottom: "1rem" }}>
           En 2025 nos desplazamos a Madrid para conocer la tienda de la asociación
           y comprar el material textil que elaboran las mujeres de Benín, para que

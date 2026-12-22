@@ -4,6 +4,13 @@ export default function Contacto() {
       <section className="tarjeta-presentacion">
         <h1 className="titulo-principal">Contacto</h1>
 
+        <img
+          src="/images/logo2.jpg"
+          alt="Tarjeta"
+          className="imagen-proyecto"
+        />
+
+
         <p style={{ fontSize: "1.15rem", marginBottom: "0.75rem" }}>
           Puedes escribirnos a:
         </p>

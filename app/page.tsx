@@ -20,6 +20,12 @@ export default function Home() {
           El proyecto nace al confluir una maestra y dos trabajadoras sociales en un recurso de acogida para mujeres, hijas e hijos que han sufrido violencia de género, donde después de muchos años de experiencia nos damos cuenta de que tras el paso por el centro de recuperación es necesario en muchos casos seguir acompañando hacia la inclusión social y laboral a estas mujeres, ya que muchas de ellas cuentan con una escasa red de apoyo, no dominan la lengua y sus recursos económicos, formación y experiencia laboral son muy limitados.
         </p>
 
+        <img
+          src="/images/inicio01.jpg"
+          alt="Inicio"
+          className="imagen-proyecto"
+        />
+
         <p style={{ fontSize: "1.15rem", margin: 0 }}>
           Con ello decidimos crear un taller para la formación en costura y confección de bolsos, fundas de gafas, entre otras piezas, siendo estas mujeres las protagonistas del proyecto y con el compromiso de utilizar materia prima elaborada a su vez por otras mujeres en situación de vulnerabilidad o exclusión social.
         </p>
@@ -32,6 +38,15 @@ export default function Home() {
           Trabajamos en distintas iniciativas que fomentan la creatividad, la
           inclusión y el apoyo a colectivos locales e internacionales.
         </p>
+
+        <Link href="/proyectos">
+        <img
+          src="/images/inicio02.jpg"
+          alt="Inicio"
+          className="imagen-proyecto"
+        />
+        </Link>
+
         <Link href="/proyectos" className="btn-benacantil">
           Ver proyectos →
         </Link>
@@ -44,18 +59,30 @@ export default function Home() {
           Descubre algunos de los productos que elaboramos y que forman parte de
           nuestras actividades.
         </p>
+
+        <Link href="/galeria">
+        <img
+          src="/galeria/mas/f03.jpg"
+          alt="Inicio"
+          className="imagen-proyecto"
+        />
+        </Link>
+
         <Link href="/galeria" className="btn-benacantil">
           Ver galería →
         </Link>
       </section>
 
       {/* Cierre */}
-      <section style={{ padding: "0.5rem 0" }}>
+      <section className="tarjeta-seccion">
         <h2 className="titulo-seccion">Colabora con nosotros</h2>
         <p>
           Si quieres colaborar o saber más sobre nuestras actividades, no dudes
           en contactar con nosotros.
         </p>
+        <Link href="/contacto" className="btn-benacantil">
+          Contacto →
+        </Link>
       </section>
     </div>
   );

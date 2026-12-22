@@ -3,6 +3,11 @@
 import { use, useState } from "react";
 
 const galerias = {
+  coleccion2027: {
+    titulo: "Colección 2027",
+    imagenes: ["f01.jpg", "f02.jpg", "f03.jpg", "f04.jpg", "f05.jpg", "f06.jpg", "f07.jpg", "f08.jpg", "f09.jpg", "f10.jpg", "f11.jpg", "f12.jpg", "f13.jpg", "f14.jpg", "f15.jpg", "f16.jpg", "f17.jpg", "f18.jpg"],
+  },
+
   chaouen: {
     titulo: "Cooperativa Chaouen",
     imagenes: [
